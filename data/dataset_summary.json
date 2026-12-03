@@ -1,0 +1,11 @@
+{
+  "phiusiil_raw_rows": 235795,
+  "iscx_benign_raw_rows": 35378,
+  "combined_raw_rows": 271173,
+  "invalid_or_malformed_dropped": 9,
+  "conflicting_label_rows_dropped": 0,
+  "duplicates_removed": 437,
+  "final_clean_rows": 270727,
+  "legitimate_count": 170227,
+  "phishing_count": 100500
+}

@@ -1,0 +1,33 @@
+<svg viewBox="0 0 460 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="PhishShield AI threat inspection overview">
+  <rect x="0" y="0" width="460" height="320" rx="14" fill="#15171C"/>
+  <circle cx="370" cy="60" r="110" fill="#D7193F" fill-opacity="0.09"/>
+  <circle cx="90" cy="270" r="95" fill="#16845B" fill-opacity="0.09"/>
+  <rect x="18" y="16" width="424" height="34" rx="8" fill="#1E2129" stroke="#2D313D"/>
+  <circle cx="36" cy="33" r="4.5" fill="#D7193F"/>
+  <circle cx="51" cy="33" r="4.5" fill="#E5A126"/>
+  <circle cx="66" cy="33" r="4.5" fill="#16845B"/>
+  <rect x="92" y="25" width="230" height="16" rx="5" fill="#15171C"/>
+  <text x="104" y="36.5" fill="#9CA3AF" font-size="9.5" font-family="Plus Jakarta Sans, Arial, sans-serif">phishshield.ai / link-inspector</text>
+  <path d="M122 86 L74 106 V149 C74 184 94.5 215 122 225 C149.5 215 170 184 170 149 V106 L122 86 Z" fill="#1E2129" stroke="#D7193F" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M122 100 L86 115 V148 C86 176 101.5 201 122 209 C142.5 201 158 176 158 148 V115 L122 100 Z" fill="#D7193F" fill-opacity="0.16"/>
+  <path d="M104 153 L116 165 L142 138" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="196" y="76" width="240" height="62" rx="11" fill="#1E2129" stroke="#2D313D"/>
+  <text x="212" y="98" fill="#9CA3AF" font-size="10" font-weight="600" font-family="Plus Jakarta Sans, Arial, sans-serif">RISK CLASSIFICATION</text>
+  <rect x="212" y="108" width="90" height="20" rx="10" fill="#D7193F" fill-opacity="0.22" stroke="#D7193F" stroke-width="1"/>
+  <text x="225" y="121.5" fill="#FF8FA3" font-size="10" font-weight="700" font-family="Plus Jakarta Sans, Arial, sans-serif">HIGH RISK</text>
+  <text x="374" y="120" fill="#FFFFFF" font-size="18" font-weight="800" font-family="Plus Jakarta Sans, Arial, sans-serif">92/100</text>
+  <rect x="196" y="150" width="240" height="94" rx="11" fill="#1E2129" stroke="#2D313D"/>
+  <text x="212" y="171" fill="#FFFFFF" font-size="10.5" font-weight="700" font-family="Plus Jakarta Sans, Arial, sans-serif">Detected Link Signals</text>
+  <text x="212" y="191" fill="#D1D5DB" font-size="9.5" font-family="Plus Jakarta Sans, Arial, sans-serif">Brand Impersonation</text>
+  <rect x="330" y="183" width="90" height="7" rx="3.5" fill="#2D313D"/>
+  <rect x="330" y="183" width="80" height="7" rx="3.5" fill="#D7193F"/>
+  <text x="212" y="210" fill="#D1D5DB" font-size="9.5" font-family="Plus Jakarta Sans, Arial, sans-serif">Suspicious Keywords</text>
+  <rect x="330" y="202" width="90" height="7" rx="3.5" fill="#2D313D"/>
+  <rect x="330" y="202" width="68" height="7" rx="3.5" fill="#E5A126"/>
+  <text x="212" y="229" fill="#D1D5DB" font-size="9.5" font-family="Plus Jakarta Sans, Arial, sans-serif">Zero-Visit Isolation</text>
+  <rect x="330" y="221" width="90" height="7" rx="3.5" fill="#2D313D"/>
+  <rect x="330" y="221" width="90" height="7" rx="3.5" fill="#16845B"/>
+  <rect x="18" y="262" width="418" height="38" rx="9" fill="#1E2129" stroke="#2D313D"/>
+  <circle cx="38" cy="281" r="5" fill="#16845B"/>
+  <text x="52" y="284.5" fill="#E5E7EB" font-size="10" font-weight="600" font-family="Plus Jakarta Sans, Arial, sans-serif">Static link inspection complete &#8212; destination never opened</text>
+</svg>

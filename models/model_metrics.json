@@ -1,0 +1,133 @@
+{
+  "selected_model": "LogisticRegression",
+  "trained_at_utc": "2026-12-03 07:08:59 UTC",
+  "train_samples": 216581,
+  "test_samples": 54146,
+  "feature_count": 35,
+  "feature_columns": [
+    "url_length",
+    "domain_length",
+    "path_length",
+    "query_length",
+    "num_subdomains",
+    "path_depth",
+    "uses_ip_address",
+    "is_https",
+    "has_non_standard_port",
+    "is_url_shortener",
+    "has_punycode",
+    "is_suspicious_tld",
+    "tld_length",
+    "has_at_symbol",
+    "has_double_slash_path",
+    "has_suspicious_symbols",
+    "suspicious_keyword_count",
+    "has_suspicious_keywords",
+    "brand_in_subdomain_or_path",
+    "dot_count",
+    "hyphen_count",
+    "domain_hyphen_count",
+    "underscore_count",
+    "slash_count",
+    "question_count",
+    "equal_count",
+    "ampersand_count",
+    "percent_count",
+    "digit_count",
+    "domain_digit_count",
+    "special_char_count",
+    "digit_ratio",
+    "letter_ratio",
+    "url_entropy",
+    "domain_entropy"
+  ],
+  "dataset_summary": {
+    "phiusiil_raw_rows": 235795,
+    "iscx_benign_raw_rows": 35378,
+    "combined_raw_rows": 271173,
+    "invalid_or_malformed_dropped": 9,
+    "conflicting_label_rows_dropped": 0,
+    "duplicates_removed": 437,
+    "final_clean_rows": 270727,
+    "legitimate_count": 170227,
+    "phishing_count": 100500
+  },
+  "candidate_evaluations": {
+    "LogisticRegression": {
+      "accuracy": 0.9483,
+      "precision": 0.9326,
+      "recall": 0.9278,
+      "f1_score": 0.9302,
+      "roc_auc": 0.9637,
+      "confusion_matrix": {
+        "true_negative": 32699,
+        "false_positive": 1347,
+        "false_negative": 1452,
+        "true_positive": 18648
+      },
+      "training_seconds": 3.01,
+      "generalization_check": {
+        "passed": 11,
+        "total": 11,
+        "pass_rate": 1.0
+      }
+    },
+    "RandomForest": {
+      "accuracy": 0.9962,
+      "precision": 0.9986,
+      "recall": 0.9911,
+      "f1_score": 0.9949,
+      "roc_auc": 0.9985,
+      "confusion_matrix": {
+        "true_negative": 34019,
+        "false_positive": 27,
+        "false_negative": 178,
+        "true_positive": 19922
+      },
+      "training_seconds": 10.1,
+      "generalization_check": {
+        "passed": 6,
+        "total": 11,
+        "pass_rate": 0.5455
+      }
+    },
+    "HistGradientBoosting": {
+      "accuracy": 0.9963,
+      "precision": 0.9985,
+      "recall": 0.9915,
+      "f1_score": 0.995,
+      "roc_auc": 0.9987,
+      "confusion_matrix": {
+        "true_negative": 34016,
+        "false_positive": 30,
+        "false_negative": 171,
+        "true_positive": 19929
+      },
+      "training_seconds": 5.85,
+      "generalization_check": {
+        "passed": 6,
+        "total": 11,
+        "pass_rate": 0.5455
+      }
+    }
+  },
+  "selected_metrics": {
+    "accuracy": 0.9483,
+    "precision": 0.9326,
+    "recall": 0.9278,
+    "f1_score": 0.9302,
+    "roc_auc": 0.9637,
+    "confusion_matrix": {
+      "true_negative": 32699,
+      "false_positive": 1347,
+      "false_negative": 1452,
+      "true_positive": 18648
+    },
+    "training_seconds": 3.01,
+    "generalization_check": {
+      "passed": 11,
+      "total": 11,
+      "pass_rate": 1.0
+    }
+  }
+}
